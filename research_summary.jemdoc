@@ -10,6 +10,7 @@
 
 
 === Signal detection and estimation
+- [https://arxiv.org/abs/2611.29496 RF-Florence: Unified RF Detection and Physical Grounding with a Foundation Model] (arXiv preprint, 2026).
 - [https://ieeexplore.ieee.org/document/11676079/ Noncoherent detection of constant-envelope signals for mobile edge applications—asymptotically optimal detectors and a reliability-based intelligent detector] (IEEE Transactions on Mobile Computing, 2026).
 
 === Radio map Construction and Application
@@ -20,8 +21,8 @@
 
 === ISAC & WSN
 - [https://doi.org/10.1109/TNSE.2025.3649043 UAV detection and localization: A RF-based framework via multiple stations collaboration] (IEEE TNSE, 2026; *co-first author*).
-- Resource optimization in wireless sensing and localization networks (Applied Sciences 2024).
-- Scheduling in wireless cooperative localization networks with intelligent eavesdroppers (WCMC 2024).
+- [https://doi.org/10.3390/app14062665 Resource optimization using a step-by-step scheme in wireless UWB sensing and localization networks] (Applied Sciences 2024).
+- [https://doi.org/10.1155/2023/7533455 Scheduling in wireless cooperative localization networks with intelligent eavesdroppers] (WCMC 2023).
 - Power allocation in infrastructure-limited integrated sensing and localization networks (VTC 2022-Fall).
 - Multipath ghosts mitigation for radar-based positioning systems (VTC 2022-Fall).
 - Reliable target positioning in complicated environments using multiple radar observations (GLOBECOM 2021).
