@@ -22,64 +22,19 @@
 <div id="toptitle">
 <h1>Research Summary</h1>
 </div>
-<ul>
-<li><p>Signal detection and estimation</p>
-</li>
-<li><p>Radio map construction and application</p>
-</li>
-<li><p>Integrated sensing and communications</p>
-</li>
-<li><p>Wireless sensor network</p>
-</li>
-<li><p>Resource allocation</p>
-</li>
-<li><p>Deep learning based radar signal processing</p>
-</li>
-</ul>
-<h3>Signal detection and estimation</h3>
-<ul>
-<li><p><a href="https://arxiv.org/abs/2611.29496">RF-Florence: Unified RF Detection and Physical Grounding with a Foundation Model</a> (arXiv preprint, 2026).</p>
-</li>
-<li><p><a href="https://ieeexplore.ieee.org/document/11676079/">Noncoherent detection of constant-envelope signals for mobile edge applications—asymptotically optimal detectors and a reliability-based intelligent detector</a> (IEEE Transactions on Mobile Computing, 2026).</p>
-</li>
-</ul>
-<h3>Radio map Construction and Application</h3>
-<ul>
-<li><p><a href="https://doi.org/10.1109/ICCWorkshops63917.2026.11586741">Physics-aware tensor reconstruction for radio maps in pixel-based fluid antenna systems</a> (IEEE ICC Workshops, 2026).</p>
-</li>
-<li><p><a href="https://arxiv.org/abs/2605.15560">Privacy-preserving federated radio map learning for wireless digital twins via adaptive noise allocation</a> (IEEE SPAWC, 2026; <a href="https://2026.ieeespawc.org/technical-program/">Paper ID 241</a>).</p>
-</li>
-<li><p>Discovering CSI evolution using radio map for massive MIMO channel estimation (ICC 2024).</p>
-</li>
-<li><p>Antenna pattern calibration in low-altitude air-to-ground sensing via radio map (ICCC Workshops 2024).</p>
-</li>
-</ul>
-<h3>ISAC &amp; WSN</h3>
-<ul>
-<li><p><a href="https://doi.org/10.1109/TNSE.2025.3649043">UAV detection and localization: A RF-based framework via multiple stations collaboration</a> (IEEE TNSE, 2026; <b>co-first author</b>).</p>
-</li>
-<li><p><a href="https://doi.org/10.3390/app14062665">Resource optimization using a step-by-step scheme in wireless UWB sensing and localization networks</a> (Applied Sciences 2024).</p>
-</li>
-<li><p><a href="https://doi.org/10.1155/2023/7533455">Scheduling in wireless cooperative localization networks with intelligent eavesdroppers</a> (WCMC 2023).</p>
-</li>
-<li><p>Power allocation in infrastructure-limited integrated sensing and localization networks (VTC 2022-Fall).</p>
-</li>
-<li><p>Multipath ghosts mitigation for radar-based positioning systems (VTC 2022-Fall).</p>
-</li>
-<li><p>Reliable target positioning in complicated environments using multiple radar observations (GLOBECOM 2021).</p>
-</li>
-</ul>
-<h3>Radar signal processing &amp; machine learning</h3>
-<ul>
-<li><p>Multipath ghosts mitigation for radar-based positioning systems (VTC 2022-Fall).</p>
-</li>
-<li><p>Reliable target positioning in complicated environments using multiple radar observations (GLOBECOM 2021).</p>
-</li>
-<li><p>Human activity classification with radar signal processing and machine learning (UCET 2020).</p>
-</li>
-<li><p>Elderly care: deep learning for multi-domain activity classification (UCET 2020).</p>
-</li>
-</ul>
+<p>My research focuses on signal detection, radio mapping, and localization in wireless networks. I study how receivers can detect signals when phase information is unavailable, how sparse measurements can reveal coverage across space, and how multiple sensing stations can work together to locate a moving target.</p>
+<h3>Signal Detection and RF Signal Understanding</h3>
+<p>How can a receiver tell whether a transmission is present using only the magnitude of the received signal? For constant-envelope signals, we derived an energy detector for low signal-to-noise ratios and an amplitude detector for high ratios. We then combined their decisions so the receiver can operate without knowing the instantaneous ratio. RF-Florence takes a radio spectrogram and finds transmissions that match a request, such as a frequency-shift-keyed signal that starts within the first four milliseconds.</p>
+<p><a href="https://ieeexplore.ieee.org/document/11676079/">Noncoherent detection (IEEE TMC, 2026)</a> · <a href="https://arxiv.org/abs/2611.29496">RF-Florence (arXiv preprint, 2026)</a></p>
+<h3>Radio Maps and Wireless Digital Twins</h3>
+<p>A radio map estimates how signal strength varies across an area, even at locations where no measurement is available. For pixel-based fluid antennas, we used predictable gain differences between antenna modes to reconstruct the map from sparse measurements and recover the edges of shadowed regions. In joint work with Jijia Tian and colleagues, we studied how to learn a shared map while keeping measurements on each device. We allocated more noise to the parts of a model update most likely to reveal the transmitter's location.</p>
+<p><a href="https://doi.org/10.1109/ICCWorkshops63917.2026.11586741">Physics-aware radio map reconstruction (IEEE ICC Workshops, 2026)</a> · <a href="https://arxiv.org/abs/2605.15560">Privacy-preserving federated radio map learning (IEEE SPAWC, 2026)</a></p>
+<h3>Wireless Sensing and Localization</h3>
+<p>We combine observations from several cellular base stations to detect and locate a low-flying unmanned aerial vehicle (UAV). In a second study, the UAV itself carries the receiver and tracks a moving transmitter. A 3D map helps distinguish locations with a clear radio path from those where buildings block the signal.</p>
+<p><a href="https://doi.org/10.1109/TNSE.2025.3649043">Multi-station UAV detection and localization (IEEE TNSE, 2026)</a> · <b>Co-first author with Tianhao Liang.</b><br />
+<a href="https://ieeexplore.ieee.org/document/11442750/">Map-informed localization of a moving source (European Wireless, 2025)</a></p>
+<p>My earlier work used observations from multiple radars to improve target positioning and micro-Doppler signatures to recognize human activities.</p>
+<p><a href="publications.html">Full publication list</a></p>
 </td>
 </tr>
 </table>
