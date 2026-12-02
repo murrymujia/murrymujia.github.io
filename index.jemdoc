@@ -1,4 +1,4 @@
-# jemdoc: menu{MENU}{index.html}, nofooter, mobileviewport
+# jemdoc: menu{MENU}{index.html}, nofooter, mobileviewport, nodefaultcss, addcss{jemdoc.css?v=rf-spectrum}
 == Mu Jia
 
 ~~~
