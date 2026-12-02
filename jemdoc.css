@@ -383,7 +383,6 @@ table.imgtable, table.imgtable td {
     padding: 1.15em 0;
     border-bottom: 1px solid #dddddd;
 }
-#news-rf-florence { grid-template-columns: min(38%, 27rem) minmax(0, 1fr); }
 .news-item > .news-body:only-child { grid-column: 1 / -1; }
 .news-item:last-child { border-bottom: 0; }
 .news-figure { margin: 0; }
@@ -398,8 +397,6 @@ table.imgtable, table.imgtable td {
 @media (max-width: 760px) {
     .news-item { grid-template-columns: 1fr; gap: 0.8em; }
     .news-figure { max-width: 320px; }
-    #news-rf-florence { grid-template-columns: minmax(0, 1fr); }
-    #news-rf-florence .news-figure { max-width: 100%; }
 }
 
 /* Let the homepage news use the full phone width below the navigation. */

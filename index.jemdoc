@@ -1,4 +1,4 @@
-# jemdoc: menu{MENU}{index.html}, nofooter, mobileviewport, nodefaultcss, addcss{jemdoc.css?v=rf-spectrum}
+# jemdoc: menu{MENU}{index.html}, nofooter, mobileviewport, nodefaultcss, addcss{jemdoc.css?v=news-figures}
 == Mu Jia
 
 ~~~
@@ -20,31 +20,31 @@ I am a Ph.D. candidate in the [https://sai.cuhk.edu.cn/en School of Artificial I
 ~~~
 {}{raw}
 <div class="news-list" id="news">
-  <div class="news-item" id="news-rf-florence">
-    <div class="news-figure">
-      <a href="photos/news/rf-florence-spectrum.svg" target="_blank" rel="noopener" title="Open the full-size spectrogram">
-        <img src="photos/news/rf-florence-spectrum.svg" width="556" height="414" alt="Of four transmissions, the gold box marks the FSK signal starting near 2.5 ms, before the dotted 4 ms threshold." loading="lazy" />
-      </a>
-      <p class="news-caption">The gold box marks the FSK signal that matches the query in Fig. 1(a).</p>
-    </div>
-    <div class="news-body">
-      <p class="news-meta">November 2026 &middot; arXiv preprint</p>
-      <h3 class="news-title"><a href="https://arxiv.org/abs/2611.29496">RF-Florence: Unified RF Detection and Physical Grounding with a Foundation Model</a></h3>
-      <p class="news-authors"><b>Mu Jia</b>, <a href="http://chenjunting.org/">Junting Chen</a>, and <a href="https://sai.cuhk.edu.cn/en/teacher/159">Pooi-Yuen Kam</a></p>
-      <p class="news-summary">RF-Florence uses one model to locate transmissions in a radio spectrogram, identify the waveform in a selected region, and find signals that match a request. For example, it can pick out a frequency-shift keying (FSK) signal that starts within the first four milliseconds.</p>
-      <p class="news-links"><a href="https://arxiv.org/abs/2611.29496">Preprint</a> &middot; <a href="photos/news/rf-florence-framework.pdf" target="_blank" rel="noopener">Full framework (Fig. 1a, PDF)</a></p>
-    </div>
-  </div>
-  <div class="news-milestones">
-    <p><b>September 2026:</b> I transferred to the newly established <a href="https://sai.cuhk.edu.cn/en">School of Artificial Intelligence (SAI)</a> at CUHK-Shenzhen.</p>
-    <p><b>June 2026:</b> I passed my Ph.D. qualifying examination (QE).</p>
-  </div>
   <div class="news-item" id="news-tmc-wechat">
     <div class="news-body">
       <p class="news-meta">WeChat coverage</p>
       <h3 class="news-title" lang="zh-CN"><a href="https://mp.weixin.qq.com/s/mTiZeaej7saMIuUDsZI-Vg">智跃前沿｜港中大（深圳）甘培润教授及学生合作论文在计算机网络领域国际顶级期刊IEEE Transactions on Mobile Computing发表</a></h3>
       <p class="news-summary">A Chinese-language feature on <a href="#news-tmc">our TMC paper on noncoherent signal detection</a>.</p>
     </div>
+  </div>
+  <div class="news-item" id="news-rf-florence">
+    <div class="news-figure">
+      <a href="photos/news/rf-florence-framework.pdf" target="_blank" rel="noopener" title="View the full-size figure">
+        <img src="photos/news/rf-florence-spectrogram-panel.png" width="788" height="514" alt="A spectrogram with four labeled transmissions: two OFDM signals, one FSK signal, and one QPSK signal." loading="lazy" />
+      </a>
+      <p class="news-caption">Four transmissions detected in one radio spectrogram (detail from Fig. 1a).</p>
+    </div>
+    <div class="news-body">
+      <p class="news-meta">November 2026 &middot; arXiv preprint</p>
+      <h3 class="news-title"><a href="https://arxiv.org/abs/2611.29496">RF-Florence: Unified RF Detection and Physical Grounding with a Foundation Model</a></h3>
+      <p class="news-authors"><b>Mu Jia</b>, <a href="http://chenjunting.org/">Junting Chen</a>, and <a href="https://sai.cuhk.edu.cn/en/teacher/159">Pooi-Yuen Kam</a></p>
+      <p class="news-summary">RF-Florence uses one model to locate transmissions in a radio spectrogram, identify the waveform in a selected region, and find signals that match a request. For example, it can pick out a frequency-shift keying (FSK) signal that starts within the first four milliseconds.</p>
+      <p class="news-links"><a href="https://arxiv.org/abs/2611.29496">Preprint</a> &middot; <a href="photos/news/rf-florence-framework.pdf" target="_blank" rel="noopener">View figure</a></p>
+    </div>
+  </div>
+  <div class="news-milestones">
+    <p><b>September 2026:</b> I transferred to the newly established <a href="https://sai.cuhk.edu.cn/en">School of Artificial Intelligence (SAI)</a> at CUHK-Shenzhen.</p>
+    <p><b>June 2026:</b> I passed my Ph.D. qualifying examination (QE).</p>
   </div>
   <div class="news-item" id="news-tmc">
     <div class="news-figure">
