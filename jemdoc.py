@@ -1185,6 +1185,7 @@ def procfile(f):
   showlastupdated = True
   showlastupdatedtime = True
   nodefaultcss = False
+  mobileviewport = False
   fwtitle = False
   css = []
   js = []
@@ -1226,6 +1227,9 @@ def procfile(f):
 
         elif b.startswith('showsource'):
           showsourcelink = True
+
+        elif b == 'mobileviewport':
+          mobileviewport = True
 
         elif b.startswith('nodefaultcss'):
           nodefaultcss = True
@@ -1282,6 +1286,8 @@ def procfile(f):
 
   # Get the file started with the firstbit.
   out(f.outf, f.conf['firstbit'])
+  if mobileviewport:
+    out(f.outf, '<meta name="viewport" content="width=device-width, initial-scale=1" />\n')
 
   if not nodefaultcss:
     out(f.outf, f.conf['defaultcss'])
