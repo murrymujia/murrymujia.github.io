@@ -39,6 +39,13 @@ I am a Ph.D. candidate in the [https://sai.cuhk.edu.cn/en School of Artificial I
     <p><b>September 2026:</b> I transferred to the newly established <a href="https://sai.cuhk.edu.cn/en">School of Artificial Intelligence (SAI)</a> at CUHK-Shenzhen.</p>
     <p><b>June 2026:</b> I passed my Ph.D. qualifying examination (QE).</p>
   </div>
+  <div class="news-item" id="news-tmc-wechat">
+    <div class="news-body">
+      <p class="news-meta">WeChat coverage</p>
+      <h3 class="news-title" lang="zh-CN"><a href="https://mp.weixin.qq.com/s/mTiZeaej7saMIuUDsZI-Vg">智跃前沿｜港中大（深圳）甘培润教授及学生合作论文在计算机网络领域国际顶级期刊IEEE Transactions on Mobile Computing发表</a></h3>
+      <p class="news-summary">A Chinese-language feature on <a href="#news-tmc">our TMC paper on noncoherent signal detection</a>.</p>
+    </div>
+  </div>
   <div class="news-item" id="news-tmc">
     <div class="news-figure">
       <a href="photos/news/tmc-detection-performance.png" target="_blank" rel="noopener" title="View the full-size figure">
@@ -51,7 +58,7 @@ I am a Ph.D. candidate in the [https://sai.cuhk.edu.cn/en School of Artificial I
       <h3 class="news-title"><a href="https://ieeexplore.ieee.org/document/11676079/">Noncoherent Detection of Constant-Envelope Signals for Mobile Edge Applications &ndash; Asymptotically Optimal Detectors and a Reliability-Based Intelligent Detector</a></h3>
       <p class="news-authors"><b>Mu Jia</b>, <a href="http://chenjunting.org/">Junting Chen</a>, <a href="https://www2.ae-info.org/ae/Member/Liang_Ying-Chang">Ying-Chang Liang</a>, and <a href="https://sai.cuhk.edu.cn/en/teacher/159">Pooi-Yuen Kam</a></p>
       <p class="news-summary">We study how small wireless devices can detect constant-envelope signals using only received magnitudes. The work derives energy and amplitude detectors for different SNR regimes and combines their decisions with an offline-calibrated reliability rule that needs no instantaneous SNR at runtime.</p>
-      <p class="news-links"><a href="https://ieeexplore.ieee.org/document/11676079/">Paper</a> &middot; <a href="https://mp.weixin.qq.com/s/mTiZeaej7saMIuUDsZI-Vg">WeChat article (中文)</a> &middot; <a href="photos/news/tmc-detection-performance.png" target="_blank" rel="noopener">View figure</a></p>
+      <p class="news-links"><a href="https://ieeexplore.ieee.org/document/11676079/">Paper</a> &middot; <a href="photos/news/tmc-detection-performance.png" target="_blank" rel="noopener">View figure</a></p>
     </div>
   </div>
   <div class="news-item" id="news-spawc">

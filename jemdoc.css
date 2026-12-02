@@ -383,6 +383,7 @@ table.imgtable, table.imgtable td {
     padding: 1.15em 0;
     border-bottom: 1px solid #dddddd;
 }
+.news-item > .news-body:only-child { grid-column: 1 / -1; }
 .news-item:last-child { border-bottom: 0; }
 .news-figure { margin: 0; }
 .news-figure img { display: block; width: 100%; height: auto; }
